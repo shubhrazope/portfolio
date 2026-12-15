@@ -1,21 +1,17 @@
 /* =========================================================
-   1. COLOURS & FONTS: edit these to restyle the whole site
+   1. COLOURS & FONTS
    ========================================================= */
-/*
-  Palette: Black (base), Plum (depth), Wine (accent), Mist (surface), White (text + light)
-  plus three supporting shades that sit well with it: Berry, Rose and a blush-tinted Mist.
-*/
 :root {
-  --night: #0c0c14; /* Black: base (hero, contact, dark cards) */
-  --night-2: #44142c; /* Plum: depth */
-  --wine: #642444; /* Wine: accent on light backgrounds */
-  --berry: #a63a74; /* Berry: a brighter wine, so the accent still shows on dark backgrounds */
-  --rose: #d4a9c3; /* Rose: soft highlight text and icons on dark */
-  --paper: #ede7ee; /* Mist with a hint of blush: page surface */
-  --white: #ffffff; /* White: cards and text on dark */
-  --tint: #f3f3f8; /* Mist + White: soft fills on light */
-  --ink: #0c0c14; /* text on light */
-  --muted: #55556a; /* softer text */
+  --night: #0c0c14;
+  --night-2: #44142c;
+  --wine: #642444;
+  --berry: #a63a74;
+  --rose: #d4a9c3;
+  --paper: #ede7ee;
+  --white: #ffffff;
+  --tint: #f3f3f8;
+  --ink: #0c0c14;
+  --muted: #55556a;
 
   --radius: 22px;
 
@@ -34,10 +30,12 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  overflow-x: hidden;
 }
 
 body {
   overflow-x: hidden;
+  overflow-x: clip;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--body);
@@ -95,7 +93,7 @@ h3 {
 }
 
 /* =========================================================
-   3. NAVIGATION (floats over the hero)
+   3. NAVIGATION
    ========================================================= */
 .nav {
   position: fixed;
@@ -181,7 +179,6 @@ h3 {
 }
 
 .btn {
-  /* flex centres the icon and text both ways, so the label sits in the exact middle */
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -191,7 +188,7 @@ h3 {
   border-radius: 99px;
   border: 2px solid currentColor;
   font: 700 1rem var(--body);
-  line-height: 1; /* the font shorthand above resets line-height, so set it after it */
+  line-height: 1;
   text-decoration: none;
   color: inherit;
   background: transparent;
@@ -203,7 +200,6 @@ h3 {
     box-shadow 0.5s;
 }
 
-/* icon inside a button: sized to the text, takes the button's colour */
 .btn-ico {
   flex: none;
   width: 1.25em;
@@ -255,7 +251,6 @@ h3 {
   overflow: hidden;
 }
 
-/* soft glow in the corner */
 .hero::before {
   content: "";
   position: absolute;
@@ -283,7 +278,6 @@ h3 {
   color: var(--rose);
 }
 
-/* Giant faint monogram behind the hero content */
 .monogram {
   position: absolute;
   left: 50%;
@@ -304,7 +298,6 @@ h3 {
   color: rgba(166, 58, 116, 0.16);
 }
 
-/* Photo circle + name, sits above the headline */
 .intro {
   display: flex;
   align-items: center;
@@ -333,7 +326,6 @@ h3 {
   object-fit: cover;
 }
 
-/* shows only until photo.jpg is added */
 .avatar-fallback {
   position: absolute;
   inset: 0;
@@ -396,7 +388,6 @@ h3 {
   margin-top: 4.5rem;
 }
 
-/* the wire */
 .pipe::before {
   content: "";
   position: absolute;
@@ -407,7 +398,6 @@ h3 {
   background: rgba(255, 255, 255, 0.2);
 }
 
-/* the travelling pulse */
 .pipe::after {
   content: "";
   position: absolute;
@@ -461,15 +451,22 @@ h3 {
 /* =========================================================
    6. SCROLLING SKILLS STRIP
    ========================================================= */
+.marquee-wrap {
+  overflow: hidden;
+  padding: 1.5rem 0;
+  margin-top: -2.7rem;
+  position: relative;
+  z-index: 2;
+}
+
 .marquee {
   background: linear-gradient(90deg, var(--night-2), var(--wine), var(--berry));
   color: var(--white);
   overflow: hidden;
   padding: 1rem 0;
   transform: rotate(-1.2deg);
-  margin: -1.2rem -2rem 0;
+  margin: 0 -2rem;
   position: relative;
-  z-index: 2;
 }
 
 .track {
@@ -566,7 +563,6 @@ h3 {
   opacity: 0.65;
 }
 
-/* ---- The animated water tank ---- */
 .tank {
   position: relative;
   height: 340px;
@@ -586,7 +582,6 @@ h3 {
   animation: fill 14s ease-in-out infinite alternate;
 }
 
-/* the wave on the water surface: a tiny SVG that repeats and slides sideways */
 .water::before {
   content: "";
   position: absolute;
@@ -662,7 +657,6 @@ h3 {
   }
 }
 
-/* ---- Project links and cards ---- */
 a.feature,
 a.card {
   text-decoration: none;
@@ -732,7 +726,7 @@ a.card {
 }
 
 /* =========================================================
-   8. SERVICES (colour blocks)
+   8. SERVICES
    ========================================================= */
 .services {
   display: grid;
@@ -932,7 +926,6 @@ a.card {
   transform: rotate(-8deg) scale(1.08);
 }
 
-/* ---- Contact form ---- */
 .form {
   display: grid;
   gap: 0.4rem;
@@ -985,7 +978,6 @@ a.card {
   display: none;
 }
 
-/* ---- Footer ---- */
 .footer {
   display: flex;
   flex-wrap: wrap;
@@ -1035,7 +1027,6 @@ a.card {
   }
 }
 
-/* Visitors who prefer no motion get a calm page */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -1051,11 +1042,7 @@ a.card {
 
 /* =========================================================
    12. MORE MOTION (CSS only)
-   The "reduced motion" rule above switches all of this off
-   for visitors who ask for it.
    ========================================================= */
-
-/* ---- Hero: items arrive one after another ---- */
 .hero .pill {
   animation: rise 1.6s ease both;
 }
@@ -1082,7 +1069,6 @@ a.card {
   }
 }
 
-/* ---- Signal path: each box lights up as the pulse passes it ---- */
 .node {
   animation: nodeglow 10s linear infinite;
 }
@@ -1117,12 +1103,10 @@ a.card {
   }
 }
 
-/* ---- Skills strip pauses when you point at it ---- */
 .marquee:hover .track {
   animation-play-state: paused;
 }
 
-/* ---- Nav links: underline slides in ---- */
 .nav nav a {
   position: relative;
 }
@@ -1142,7 +1126,6 @@ a.card {
   width: 100%;
 }
 
-/* ---- Water tank: bubbles float up ---- */
 .tag {
   z-index: 2;
 }
@@ -1185,7 +1168,6 @@ a.card {
   }
 }
 
-/* ---- Toolbox: chips hop one after another when you hover a tile ---- */
 .tool-group:hover .chips span {
   animation: hop 1s ease both;
 }
@@ -1216,7 +1198,6 @@ a.card {
   }
 }
 
-/* ---- Buttons: a shine sweeps across on hover ---- */
 .btn-main {
   position: relative;
   overflow: hidden;
@@ -1245,12 +1226,8 @@ a.card {
 
 /* =========================================================
    13. SCROLL-DRIVEN EFFECTS
-   (Chrome, Edge, Safari. Other browsers simply skip them.)
-   The animation ranges below are longer than before, so each
-   reveal plays out over more scrolling and is easier to see.
    ========================================================= */
 @supports (animation-timeline: view()) {
-  /* Elements that fade and slide up as they enter the screen */
   .section h2,
   .about > *,
   .feature,
@@ -1284,7 +1261,6 @@ a.card {
     animation-range: entry 0% cover 55%;
   }
 
-  /* A bar that draws itself under each heading */
   .section h2::after,
   .contact h2::after {
     content: "";
@@ -1300,7 +1276,6 @@ a.card {
     animation-range: entry 20% cover 60%;
   }
 
-  /* Reading-progress bar along the top menu */
   .nav::after {
     content: "";
     position: absolute;
