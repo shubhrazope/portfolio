@@ -35,7 +35,6 @@
 
     <!-- ========== HERO ========== -->
     <section class="hero" id="top">
-      <!-- Giant faint monogram sitting behind the hero content -->
       <div class="monogram" aria-hidden="true">SZ<span>.</span></div>
 
       <div class="wrap">
@@ -84,7 +83,6 @@
             Let's work together
           </a>
 
-          <!-- Resume (document icon) -->
           <a class="btn" href="shubhrazope-resume.pdf" download="shubhrazope-resume.pdf">
             <svg
               class="btn-ico"
@@ -104,7 +102,6 @@
             Resume (PDF)
           </a>
 
-          <!-- GitHub -->
           <a
             class="btn"
             href="https://github.com/shubhrazope"
@@ -124,7 +121,6 @@
             GitHub
           </a>
 
-          <!-- LinkedIn -->
           <a
             class="btn"
             href="https://www.linkedin.com/in/shubhrazope"
@@ -160,38 +156,38 @@
       </div>
     </section>
 
-    <!-- Scrolling skills strip (CSS animation, the list is repeated so the loop is seamless) -->
-    <div class="marquee" aria-hidden="true">
-      <div class="track">
-        <!-- First copy -->
-        <span>Java</span>
-        <span>Spring Boot</span>
-        <span>REST APIs</span>
-        <span>PostgreSQL</span>
-        <span>SQL</span>
-        <span>JavaScript</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>C/C++</span>
-        <span>ESP32</span>
-        <span>Relay control</span>
-        <span>Figma</span>
-        <span>Canva</span>
+    <!-- ========== SKILLS STRIP ========== -->
+    <div class="marquee-wrap">
+      <div class="marquee" aria-hidden="true">
+        <div class="track">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>REST APIs</span>
+          <span>PostgreSQL</span>
+          <span>SQL</span>
+          <span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>C/C++</span>
+          <span>ESP32</span>
+          <span>Relay control</span>
+          <span>Figma</span>
+          <span>Canva</span>
 
-        <!-- Second copy (makes the loop seamless) -->
-        <span>Java</span>
-        <span>Spring Boot</span>
-        <span>REST APIs</span>
-        <span>PostgreSQL</span>
-        <span>SQL</span>
-        <span>JavaScript</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>C/C++</span>
-        <span>ESP32</span>
-        <span>Relay control</span>
-        <span>Figma</span>
-        <span>Canva</span>
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>REST APIs</span>
+          <span>PostgreSQL</span>
+          <span>SQL</span>
+          <span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>C/C++</span>
+          <span>ESP32</span>
+          <span>Relay control</span>
+          <span>Figma</span>
+          <span>Canva</span>
+        </div>
       </div>
     </div>
 
@@ -417,7 +413,6 @@
             </p>
 
             <ul class="links">
-              <!-- Email -->
               <li>
                 <a href="mailto:shubhrazope@gmail.com">
                   <svg
@@ -436,7 +431,6 @@
                 </a>
               </li>
 
-              <!-- Resume -->
               <li>
                 <a href="shubhrazope-resume.pdf" download="shubhrazope-resume.pdf">
                   <svg
@@ -457,7 +451,6 @@
                 </a>
               </li>
 
-              <!-- LinkedIn -->
               <li>
                 <a
                   href="https://www.linkedin.com/in/shubhrazope"
@@ -473,7 +466,6 @@
                 </a>
               </li>
 
-              <!-- GitHub -->
               <li>
                 <a
                   href="https://github.com/shubhrazope"
@@ -492,24 +484,23 @@
           </div>
 
           <form class="form" action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="5121cb23-d96c-4b4c-823d-b1c5b1ce618d" />
-  <input type="hidden" name="subject" value="New message from your portfolio" />
+            <input type="hidden" name="access_key" value="5121cb23-d96c-4b4c-823d-b1c5b1ce618d" />
+            <input type="hidden" name="subject" value="New message from your portfolio" />
 
-  <label for="message">Message</label>
-  <textarea id="message" name="message" rows="5" required></textarea>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
 
-  <label for="name">Your name</label>
-  <input id="name" type="text" name="name" required />
+            <label for="name">Your name</label>
+            <input id="name" type="text" name="name" required />
 
-  <label for="email">Your email</label>
-  <input id="email" type="email" name="email" required />
+            <label for="email">Your email</label>
+            <input id="email" type="email" name="email" required />
 
-  <!-- spam trap -->
-  <input type="checkbox" name="botcheck" class="honey" tabindex="-1" autocomplete="off" />
+            <input type="checkbox" name="botcheck" class="honey" tabindex="-1" autocomplete="off" />
 
-  <button class="btn btn-main" type="submit">Send message</button>
-  <p id="form-status" role="status"></p>
-</form>
+            <button class="btn btn-main" type="submit">Send message</button>
+            <p id="form-status" role="status"></p>
+          </form>
         </div>
       </section>
     </main>
