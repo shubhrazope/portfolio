@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shubhra Zope's Portfolio</title>
+    <meta
+      name="description"
+      content="I build Java and Spring Boot backends and the ESP32 hardware that feeds them. Open to internships and freelance projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== NAVIGATION ========== -->
+    <header class="nav">
+      <a class="logo" href="#top">SZ<span>.</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener"
+          >Resume</a
+        >
+        <a class="nav-cta" href="#contact">Say hello</a>
+      </nav>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="top">
+      <!-- Giant faint monogram sitting behind the hero content -->
+      <div class="monogram" aria-hidden="true">SZ<span>.</span></div>
+
+      <div class="wrap">
+        <p class="pill">
+          <span class="dot"></span> Open to internships and freelance projects
+        </p>
+
+        <!-- Photo circle + name. Put your photo in the portfolio folder as photo.jpg -->
+        <div class="intro">
+          <div class="avatar">
+            <span class="avatar-fallback" aria-hidden="true">SZ</span>
+            <img
+              src="photo.png"
+              alt="Photo of Shubhra Zope"
+              width="160"
+              height="160"
+              onerror="this.remove()"
+            />
+          </div>
+          <p class="intro-name">Shubhra Zope</p>
+        </div>
+
+        <h1>Code that<br />talks to <em>hardware.</em></h1>
+        <p class="lead">
+          I'm Shubhra, a BTech E&amp;TC student with a Diploma in Computer
+          Engineering, working as a Java full-stack and IoT developer from Pune.
+          I build websites, Figma designs, Spring Boot backends and ESP32
+          circuits.
+        </p>
+
+        <div class="buttons">
+          <!-- Let's work together (chat bubble icon) -->
+          <a class="btn btn-main btn-big" href="#contact">
+            <svg
+              class="btn-ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+              />
+            </svg>
+            Let's work together
+          </a>
+
+          <!-- Resume (document icon) -->
+          <a class="btn" href="resume.pdf" target="_blank" rel="noopener">
+            <svg
+              class="btn-ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"
+              />
+              <path d="M14 3v5h5M9 13h6M9 17h6" />
+            </svg>
+            Resume (PDF)
+          </a>
+
+          <!-- GitHub -->
+          <!-- TODO: replace YOUR-USERNAME with your real GitHub username -->
+          <a
+            class="btn"
+            href="https://github.com/shubhrazope"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg
+              class="btn-ico"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+              />
+            </svg>
+            GitHub
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            class="btn"
+            href="https://www.linkedin.com/in/shubhrazope"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg
+              class="btn-ico"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+              />
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- The signal path: a pulse travels from sensor to screen (CSS only) -->
+        <div
+          class="pipe"
+          aria-label="How my projects work: sensor to ESP32 to Spring Boot to PostgreSQL to web dashboard"
+        >
+          <div class="node">
+            <b>Sensor</b><small>Ultrasonic, TDS, moisture</small>
+          </div>
+          <div class="node"><b>ESP32</b><small>Embedded C++</small></div>
+          <div class="node"><b>Spring Boot</b><small>REST API</small></div>
+          <div class="node"><b>PostgreSQL</b><small>Stored data</small></div>
+          <div class="node"><b>Web app</b><small>HTML, CSS, JS</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling skills strip (CSS animation, the list is repeated so the loop is seamless) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <!-- First copy -->
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>REST APIs</span>
+        <span>PostgreSQL</span>
+        <span>SQL</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>C/C++</span>
+        <span>ESP32</span>
+        <span>Relay control</span>
+        <span>Figma</span>
+        <span>Canva</span>
+
+        <!-- Second copy (makes the loop seamless) -->
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>REST APIs</span>
+        <span>PostgreSQL</span>
+        <span>SQL</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>C/C++</span>
+        <span>ESP32</span>
+        <span>Relay control</span>
+        <span>Figma</span>
+        <span>Canva</span>
+      </div>
+    </div>
+
+    <main>
+      <!-- ========== ABOUT ========== -->
+      <section class="section wrap" id="about">
+        <h2>About me</h2>
+        <div class="about">
+          <p class="big">
+            I like it when code does something you can actually see: a pump
+            starts, a number changes, a record shows up on screen.
+          </p>
+          <div>
+            <p>
+              I build websites and web applications with Java and Spring Boot,
+              design interfaces in Figma and Canva, and make hardware too: ESP32
+              boards, sensors and relay-controlled automation. Some projects are
+              just a website, some are just a circuit, and some join the two,
+              from a wire on a breadboard all the way to a page in the browser.
+            </p>
+            <p>
+              I spent three months as a Java intern at FirstQuad Tech Solutions,
+              where I built two complete systems. One of my IoT projects went on
+              to win prizes at two inter-college competitions.
+            </p>
+            <p>
+              Right now I'm looking for internships and freelance projects where
+              I can keep building and learning.
+            </p>
+            <a class="btn btn-main about-cta" href="#contact"
+              >Let's work together</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PROJECTS ========== -->
+      <section class="section wrap" id="work">
+        <h2>Things I've built</h2>
+
+        <!-- TODO: replace each project link below with its live website or GitHub repo -->
+        <a
+          class="feature"
+          href="https://github.com/shubhrazope/aquashield"
+          target="_blank"
+          rel="noopener"
+        >
+          <div class="tank" aria-hidden="true">
+            <div class="water"></div>
+            <span class="tag t1">Water level</span>
+            <span class="tag t2">Water quality (TDS)</span>
+            <span class="tag t3">Soil moisture</span>
+            <span class="tag relay"><i></i> Motor relay</span>
+          </div>
+          <div>
+            <p class="award">
+              🏆 2nd Prize, PCCoE Project Competition<br />
+              🏆 3rd Prize, Protech, Symbiosis Institute of Technology
+              (co-sponsored by IEEE Maharashtra Section)
+            </p>
+            <h3>AquaShield</h3>
+            <p class="kicker">IoT-based smart water management</p>
+            <p>
+              An ESP32 reads ultrasonic, moisture and TDS sensors, then switches
+              a motor through a relay on its own. I wrote the embedded code,
+              wired the hardware and built the Spring Boot backend.
+            </p>
+            <p class="stack">
+              ESP32 · Embedded C++ · Spring Boot · PostgreSQL · HTML · CSS ·
+              JavaScript
+            </p>
+            <p class="visit">View project ↗</p>
+          </div>
+        </a>
+
+        <div class="cards">
+          <a
+            class="card"
+            href="https://github.com/shubhrazope/id-card-generator"
+            target="_blank"
+            rel="noopener"
+          >
+            <p class="badge">FirstQuad internship</p>
+            <h3>ID Card Generator</h3>
+            <p>
+              A web system that stores employee records and generates ID cards
+              from templates, with photo upload and a PostgreSQL database behind
+              it.
+            </p>
+            <p class="stack">
+              Java · Spring Boot · PostgreSQL · HTML · CSS · JS
+            </p>
+            <p class="visit">View project ↗</p>
+          </a>
+          <a
+            class="card"
+            href="https://github.com/shubhrazope/society-rating-system"
+            target="_blank"
+            rel="noopener"
+          >
+            <p class="badge">FirstQuad internship</p>
+            <h3>Society Management</h3>
+            <p>
+              A central system that replaces manual society record-keeping and
+              cuts errors. I wrote the backend functions and database
+              integration.
+            </p>
+            <p class="stack">
+              Java · Spring Boot · PostgreSQL · HTML · CSS · JS
+            </p>
+            <p class="visit">View project ↗</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- ========== SERVICES ========== -->
+      <section class="section wrap" id="services">
+        <h2>How I can help</h2>
+        <div class="services">
+          <div class="service s1">
+            <h3>Backend development</h3>
+            <p>
+              REST APIs and business logic in Java and Spring Boot, connected to
+              PostgreSQL.
+            </p>
+          </div>
+          <div class="service s2">
+            <h3>Web applications</h3>
+            <p>
+              Record-keeping and management systems with clean HTML, CSS and
+              JavaScript front ends.
+            </p>
+          </div>
+          <div class="service s3">
+            <h3>IoT prototypes</h3>
+            <p>
+              ESP32 projects with sensors and relay control, plus a backend that
+              receives and stores the data.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SKILLS & TOOLS ========== -->
+      <section class="section wrap" id="skills">
+        <h2>My toolbox</h2>
+        <div class="toolbox">
+          <div class="tool-group g1">
+            <h3>Languages</h3>
+            <p class="tool-note">What I write code in.</p>
+            <div class="chips">
+              <span>Java</span>
+              <span>C/C++ (embedded)</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>SQL</span>
+            </div>
+          </div>
+
+          <div class="tool-group g2">
+            <h3>Backend and data</h3>
+            <p class="tool-note">How data moves and gets stored.</p>
+            <div class="chips">
+              <span>Spring Boot</span>
+              <span>REST APIs</span>
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="tool-group g3">
+            <h3>Hardware</h3>
+            <p class="tool-note">The parts I wire up and program.</p>
+            <div class="chips">
+              <span>ESP32</span>
+              <span>Ultrasonic sensor</span>
+              <span>Soil moisture sensor</span>
+              <span>TDS sensor</span>
+              <span>Relay modules</span>
+            </div>
+          </div>
+
+          <div class="tool-group g4">
+            <h3>Design</h3>
+            <p class="tool-note">How I plan and polish interfaces.</p>
+            <div class="chips">
+              <span>Figma</span>
+              <span>Canva</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== EXPERIENCE ========== -->
+      <section class="section wrap" id="experience">
+        <h2>Experience</h2>
+        <div class="job">
+          <div>
+            <p class="when">June – September 2025</p>
+            <h3>Java Intern</h3>
+            <p class="where">FirstQuad Tech Solutions, Pune</p>
+          </div>
+          <ul>
+            <li>Developed Java and Spring Boot applications with PostgreSQL</li>
+            <li>
+              Worked on backend logic, database connectivity and REST APIs
+            </li>
+            <li>
+              Delivered two complete systems: ID Card Generator and Society
+              Management
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ========== CONTACT ========== -->
+      <section class="contact" id="contact">
+        <div class="wrap contact-grid">
+          <div>
+            <h2>Let's build<br />something.</h2>
+            <p class="lead">
+              Got an internship opening, a freelance project or just a question?
+              Send a message and it lands straight in my inbox.
+            </p>
+
+            <ul class="links">
+              <!-- Email -->
+              <li>
+                <a href="mailto:shubhrazope@gmail.com">
+                  <svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                  </svg>
+                  <span>shubhrazope@gmail.com</span>
+                </a>
+              </li>
+
+              <!-- Resume -->
+              <li>
+                <a href="resume.pdf" target="_blank" rel="noopener">
+                  <svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"
+                    />
+                    <path d="M14 3v5h5M9 13h6M9 17h6" />
+                  </svg>
+                  <span>Download my resume (PDF)</span>
+                </a>
+              </li>
+
+              <!-- LinkedIn -->
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/shubhrazope"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                    />
+                  </svg>
+                  <span>linkedin.com/in/shubhrazope</span>
+                </a>
+              </li>
+
+              <!-- GitHub -->
+              <!-- TODO: replace YOUR-USERNAME with your real GitHub username -->
+              <li>
+                <a
+                  href="https://github.com/shubhrazope"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg class="ico" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                    />
+                  </svg>
+                  <span>github.com/shubhrazope</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!--
+          FormSubmit.co emails every message to the address in "action".
+          FIRST TIME ONLY: after publishing, send one test message, then click the
+          activation link FormSubmit emails you. After that it works for good.
+        -->
+          <form
+            class="form"
+            action="https://formsubmit.co/shubhrazope@gmail.com"
+            method="POST"
+          >
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder=""
+              required
+            ></textarea>
+
+            <label for="name">Your name</label>
+            <input id="name" type="text" name="name" placeholder="" required />
+
+            <label for="email">Your email</label>
+            <input
+              id="email"
+              type="email"
+              name="email"
+              placeholder=""
+              required
+            />
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="New message from your portfolio"
+            />
+            <input type="hidden" name="_template" value="table" />
+
+            <!-- spam trap -->
+            <input
+              type="text"
+              name="_honey"
+              class="honey"
+              tabindex="-1"
+              autocomplete="off"
+            />
+
+            <button class="btn btn-main" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer wrap">
+      <p>© <span id="year">2026</span> Shubhra Kishor Zope · Pune, India</p>
+      <p>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume</a> ·
+        <a
+          href="https://www.linkedin.com/in/shubhrazope"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+        ·
+        <a href="https://github.com/shubhrazope" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
