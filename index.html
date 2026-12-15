@@ -491,50 +491,25 @@
             </ul>
           </div>
 
-          <form
-            class="form"
-            action="https://formsubmit.co/9b9951d27ea2d47c08519d62e58bb230"
-            method="POST"
-          >
-            <label for="message">Message</label>
-            <textarea
-              id="message"
-              name="message"
-              rows="5"
-              placeholder=""
-              required
-            ></textarea>
+          <form class="form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="5121cb23-d96c-4b4c-823d-b1c5b1ce618d" />
+  <input type="hidden" name="subject" value="New message from your portfolio" />
 
-            <label for="name">Your name</label>
-            <input id="name" type="text" name="name" placeholder="" required />
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
 
-            <label for="email">Your email</label>
-            <input
-              id="email"
-              type="email"
-              name="email"
-              placeholder=""
-              required
-            />
+  <label for="name">Your name</label>
+  <input id="name" type="text" name="name" required />
 
-            <input
-              type="hidden"
-              name="_subject"
-              value="New message from your portfolio"
-            />
-            <input type="hidden" name="_template" value="table" />
+  <label for="email">Your email</label>
+  <input id="email" type="email" name="email" required />
 
-            <!-- spam trap -->
-            <input
-              type="text"
-              name="_honey"
-              class="honey"
-              tabindex="-1"
-              autocomplete="off"
-            />
+  <!-- spam trap -->
+  <input type="checkbox" name="botcheck" class="honey" tabindex="-1" autocomplete="off" />
 
-            <button class="btn btn-main" type="submit">Send message</button>
-          </form>
+  <button class="btn btn-main" type="submit">Send message</button>
+  <p id="form-status" role="status"></p>
+</form>
         </div>
       </section>
     </main>
